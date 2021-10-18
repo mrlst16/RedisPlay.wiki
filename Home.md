@@ -39,7 +39,7 @@ Once the test are ran, the results will be appended to a csv file specified in t
 Please make sure that your computer has access to this file.
 
 Coming soon:
-1. Performance enhancements
+1. Performance enhancements and profiling
 2. Refactoring
 3. Moving the test helper classes into a nuget package
 
