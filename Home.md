@@ -1,5 +1,3 @@
-# RedisPlay
-
 _Note on 10/17/2021: Performance improvement has not yet begun_
 
 
@@ -12,7 +10,8 @@ In this example, we are imagining that we have a list of television Episodes whi
 
 TDLR: The first strategy is slow, but there could be a bottleneck regarding serialization
 
-To set up the tests, you will need an appSettings.json file in the folder of the test project.  For security purposes, I have put */appSettings.json" in the gitignore.
+To set up the tests, you will need an appSettings.json file in the folder C:\RedisPlay.  For security purposes, I have put */appSettings.json" in the gitignore, opting for an external file.
+
 To get you connected, we need to know a few things:
 1. The connection string to your redis database
 2. The Username and Password to the selected database
